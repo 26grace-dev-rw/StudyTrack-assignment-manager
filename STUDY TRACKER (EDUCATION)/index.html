@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> StudyTrack | Assignment Manager </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">StudyTrack</div>
+        <p>Plan your work. Achieve your goals.</p>
+    </header>
+    <main class="container">
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">STUDY WORKSPACE</p>
+                <h1>My Assignments</h1>
+                <p>Manage your academic tasks in one place.</p>
+            </div>
+            <p id="currentDate" class="date"></p>
+        </section>
+        <section class="dashboard">
+            <article class="stat-card">
+                <p>Total Assignments</p>
+                <h2 id="totalCount">0</h2>
+            </article>
+            <article class="stat-card">
+                <p>Pending</p>
+                <h2 id="pendingCount">0</h2>
+            </article>
+            <article class="stat-card">
+                <p>In Progress</p>
+                <h2 id="progressCount">0</h2>
+            </article>
+            <article class="stat-card">
+                <p>Completed</p>
+                <h2 id="completedCount">0</h2>
+            </article>
+        </section>
+        <section class="main-content">
+            <form id="assignmentForm" class="panel">
+                <h2 id="formHeading">Add New Assignment</h2>
+                <label for="title">Assignment Title</label>
+                <input type="text" id="title" placeholder="Enter assignment title" maxlength="60" required>
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" placeholder="Enter subject name" maxlength="40" required>
+                <label for="dueDate">Due Date</label>
+                <input type="date" id="dueDate" required>
+                <label for="status">Assignment Status</label>
+                <select id="status">
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Completed">Completed</option>
+                </select>
+                <div class="form-buttons">
+                    <button type="submit" id="saveButton">Add Assignment</button>
+                    <button type="button" id="cancelButton" class="cansel hidden">Cancel</button>
+                </div>
+                <p id="feedback" role="status"></p>
+            </form>
+            <section class="panel task-section">
+                <div class="section-heading">
+                    <h2>My Task List</h2>
+                    <p>View and manage your assignments.</p>
+                </div>
+                <div class="filters">
+                    <input type="search" id="searchInput" placeholder="Search assignments..." aria-label="Search assignments">
+                    <select id="statusFilter" aria-label="filter by status">
+                        <option value="All">All Statuses</option>
+                        <option value="Pending">Pending</option>
+                        <option value="In Progress">In Progress</option>
+                        <option value="Completed">Completed</option>
+                    </select>
+                </div>
+                <div id="assignmentList"></div>
+                <p id="emptyMessage" class="empty">No assignments found. Add your first assignment!</p>
+            </section>
+        </section>
+    </main>
+    <footer>
+        <p>StudyTrack &copy; 2026 | Student Assignment Manager</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html

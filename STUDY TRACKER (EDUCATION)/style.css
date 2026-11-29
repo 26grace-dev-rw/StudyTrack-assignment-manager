@@ -1,0 +1,241 @@
+/* General styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6fc;
+    color: #202b45;
+    line-height: 1.5;
+}
+/* Header */
+.header {
+    background-color: #172554;
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+.header p {
+    color: #dbe4ff;
+    font-size: 14px;
+}
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 100px;
+    margin: 35px auto;
+}
+/* Welcome section */
+.welcome {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.eyebrow {
+    color: #3157c8;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.welcome h1 {
+    color: #172554;
+    font-size: 32px;
+    margin: 5px 0;
+}
+.welcome p {
+    color: #68738a;
+}
+.date {
+    font-size: 14px;
+}
+/* Dashboard cards */
+.dashbord {
+    display: grid;
+    grid-template-columns: repeat(4 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+.stat-card,
+.panel {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+.stat-card p {
+    color: #68738a;
+    font-size: 13px;
+}
+.stat-card h2 {
+    color: #3157c8;
+    font-size: 28px;
+    margin-top: 8px;
+}
+/* Main content layout */
+.main-content {
+    display: griid;
+    grid-template-columns: 0.85fr 1.5fr;
+    gap: 20px;
+    align-items: start;
+}
+.panel h2 {
+    color: #172554;
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+/* Form styling */
+label {
+    display: block;
+    margin: 13px 0 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
+input,
+select {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d9dfeb;
+    border-radius: 7px;
+    font-size: 14px;
+    background: white;
+}
+input:focus,
+select:focus {
+    outline: 2px solid #b9c8ff;
+    border-color: #3157c8;
+}
+.form-buttons {
+    display: flex;
+    gap: 8px;
+}
+button {
+    padding: 1px 15px;
+    border: none;
+    border-radius: 7px;
+    background: #3157c8;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+button:hover {
+    background: #172554;
+}
+.cancel {
+    background: #68738a;
+}
+.hidden {
+    display: none;
+}
+#feedback {
+    margin-top: 12px;
+    font-size: 13px;
+    color: #16794b;
+}
+/* Task section */
+.section-heading p {
+    color: #68738a;
+    font-size: 13px;
+    margin-top: -10px;
+}
+.filters {
+    display: grid;
+    grid-template-columns: 1fr 150px;
+    gap: 10px;
+    margin: 20px 0;
+}
+.task h3 {
+    color: #172554;
+    font-size: 15px;
+}
+.task p {
+    color: #68738a;
+    font-size: 12px;
+    margin-top: 5px;
+}
+/* Task buttons */
+.task-actions {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+.task-actions button {
+    margin: 0;
+    padding: 7px 10px;
+    font-size: 11px;
+}
+.delete-btn {
+    background: #c0392b;
+}
+/* Status labels */
+.status {
+    font-size: 11px;
+    padding: 5px 9px;
+    border-radius: 20px;
+    background: #eef2ff;
+    color: #3157c8;
+    font-weight: bold;
+}
+.status.completed {
+    background: #e6f6ed;
+    color: #16794b;
+}
+.status.in-progress {
+    background: #fff3d9;
+    color: #8a5700;
+}
+/* Empty message */
+.empty {
+    text-align: center;
+    color: #68738a;
+    padding: 20px;
+    font-size: 14px;
+}
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #68738a;
+    font-size: 13px;
+}
+/* Tablet responsiveness */
+@media (max-width: 800px) {
+    .main-content {
+        grid-template-columns: 1fr;
+    }
+    .dashbord {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+/* Mobile responsiveness */
+@media (max-width: 500px) {
+    .header,
+    .welcome {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .container {
+        width: 94%;
+    }
+    .filters {
+        grid-template-columns: 1fr;
+    }
+    .task {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .welcome h1 {
+        font-size: 26px;
+    }
+}
